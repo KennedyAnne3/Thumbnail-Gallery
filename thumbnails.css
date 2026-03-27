@@ -102,7 +102,7 @@ header h1 {
 
 /* Style the thumbnail gallery card. */
 .thumbnail-gallery {
-  background-color: #ffffff;
+  background-color:cadetblue;
   border-radius: 18px;
   padding: 1.5rem;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.09);
@@ -140,14 +140,14 @@ header h1 {
 
 /* Slightly enlarge the thumbnail on hover and add a shadow. */
 .thumb:hover {
-  transform: scale(1.03);
+  transform: scale(1.5);
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
 /* Highlight the currently selected thumbnail.
    This class is added and removed with jQuery. */
 .thumb.active {
-  border-color: #805ad5;
+  border-color:aqua;
   box-shadow: 0 8px 20px rgba(128, 90, 213, 0.28);
 }
 
